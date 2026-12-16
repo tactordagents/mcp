@@ -52,6 +52,6 @@ All tools are local, read-only computations. No wallet, secrets, network RPC, pe
 
 ## Tactord token
 
-Ticker: **$TACTORD**
+Ticker: **$TAC**
 
 For project information, see the [official profile](https://github.com/tactordagents).
