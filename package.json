@@ -1,0 +1,22 @@
+{
+  "name": "@tactordagents/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@tactordagents/sdk": "git+https://github.com/tactordagents/sdk.git#2aa89f7e8418f27b733f1f1a2c34be374ab569e5",
+    "@modelcontextprotocol/server": "2.5.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.5.0"
+  }
+}
