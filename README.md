@@ -1,5 +1,11 @@
 # Tactord MCP
 
+<p><img src="https://raw.githubusercontent.com/tactordagents/Tactord/main/public/tactord.svg" width="42" alt="Tactord mark"></p>
+
+[![CI](https://github.com/tactordagents/mcp/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/tactordagents/mcp/actions/workflows/test.yml)
+
+[Website](https://tactord.com) · [Ecosystem](https://github.com/tactordagents) · [Changelog](CHANGELOG.md)
+
 A local Model Context Protocol server exposing the CRE allocation model to compatible agent hosts through stdio.
 
 Built on the official MCP TypeScript SDK v2 and the pinned [Tactord SDK](https://github.com/tactordagents/sdk).
